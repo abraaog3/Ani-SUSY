@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convite de Graduação - Dra. Hellen Susy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+      .font-dancing { font-family: 'Dancing Script', cursive; }
+      .font-lora { font-family: 'Lora', serif; }
+      .font-montserrat { font-family: 'Montserrat', sans-serif; }
+      
+      body {
+        background-color: #fcf8e8;
+        background-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+      }
+
+      .invitation-wrapper {
+        max-width: 500px;
+        margin: 20px auto;
+        background-color: #ffffff;
+        position: relative;
+        box-shadow: 0 30px 60px -12px rgba(0,0,0,0.15), 0 18px 36px -18px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        min-height: 850px;
+        overflow: hidden;
+        border: 1px solid rgba(220, 209, 190, 0.3);
+      }
+
+      /* Decorative Oval Arc */
+      .decorative-arc {
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        right: 30px;
+        bottom: 30px;
+        border: 1px solid rgba(210, 190, 160, 0.4);
+        border-radius: 50% / 40%;
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .floral-piece {
+        position: absolute;
+        pointer-events: none;
+        z-index: 5;
+        opacity: 0.9;
+        transition: transform 0.3s ease;
+      }
+
+      .floral-top-left {
+        top: -10px;
+        left: -20px;
+        width: 180px;
+        transform: rotate(-10deg);
+      }
+
+      .floral-bottom-right {
+        bottom: -20px;
+        right: -30px;
+        width: 220px;
+        transform: rotate(5deg);
+      }
+
+      .floral-side-vine {
+        top: 30%;
+        right: -10px;
+        width: 100px;
+        opacity: 0.7;
+      }
+
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in {
+        animation: fadeIn 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+
+      .content-overlay {
+        position: relative;
+        z-index: 20;
+        padding: 70px 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+
+      .rsvp-card {
+        background: rgba(255, 255, 255, 0.98);
+        border: 1px solid rgba(220, 209, 190, 0.4);
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+      }
+
+      .elegant-btn {
+        background: #111;
+        color: #fff;
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        letter-spacing: 0.35em;
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        border-radius: 4px;
+      }
+      .elegant-btn:hover {
+        background: #333;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      }
+
+      /* Custom input styling */
+      .elegant-input {
+        background-color: #fcfbf9;
+        border: 1px solid #e8dfcf;
+        border-radius: 8px;
+        transition: all 0.3s ease;
+        color: #000000;
+      }
+      .elegant-input:focus {
+        border-color: #111;
+        background-color: #fff;
+        outline: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./index.tsx"></script>
+  </body>
+</html>
